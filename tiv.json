@@ -1,6 +1,14 @@
 {
   "lives": [
     {
+      "name": "电影频道",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u"
+    },
+    {
+      "name": "剧集频道",
+      "url": "https://iptv-org.github.io/iptv/categories/series.m3u"
+    },
+    {
       "name": "live",
       "url": "https://epg.pw/test_channels.m3u"
     },
