@@ -1,0 +1,12 @@
+{
+  "lives": [
+    {
+      "name": "live",
+      "url": "https://epg.pw/test_channels.m3u"
+    },
+    {
+      "name": "ipv6",
+      "url": "https://raw.githubusercontent.com/GGGGGGGGGGGGtu/tvbox/master/tvboxtv.txt"
+    }
+  ]
+}
